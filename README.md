@@ -1,4 +1,4 @@
-# HatFetch
+# ProxyHat
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,5 +64,125 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-HatFetch is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://proxyhat.com/
+ProxyHat provides residential, mobile, and static ISP proxies across 150+ countries, offering AI‑filtered IPs for web scraping, price monitoring, SERP tracking, ad verification, and other use cases. Customers can purchase proxy bandwidth by the gigabyte with no subscription, and the platform includes integrations, pricing details, and a multilingual interface. The service emphasizes privacy, reliability, and flexible deployment for developers and businesses needing diverse IP addresses.
+
+**Areas:** Proxy · API · ProxyService · WebScraping · DataPrivacy
+
+## ProxyHat on APIs.io
+
+Everything profiled for ProxyHat is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/proxyhat-com/](https://apis.io/providers/proxyhat-com/)** — or go straight to one of the APIs or properties below.
+
+### APIs (1)
+
+- [ProxyHat API](https://apis.io/apis/proxyhat-com/proxyhat-api/) — ProxyHat provides a proxy service API documented on their website, but no machine‑readable OpenAPI or other contract was found.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### AsyncAPI (1)
+
+Event-driven and webhook contracts.
+
+- [Proxyhat Com Webhooks](https://apis.io/asyncapis/proxyhat-com/proxyhat-com-webhooks/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Proxyhat Com Context](https://apis.io/jsonld/proxyhat-com/proxyhat-com-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [ProxyHat API Rules](https://apis.io/rules/proxyhat-com/proxyhat-com-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [ProxyHat Domain Security](https://apis.io/security/proxyhat-com/proxyhat-com-domain-security/)
+- [ProxyHat Vulnerability Disclosure](https://apis.io/security/proxyhat-com/proxyhat-com-vulnerability-disclosure/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [ProxyHat Plans Pricing](https://apis.io/plans/proxyhat-com/proxyhat-com-plans-pricing/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://proxyhat.com/)
+- [Documentation](https://docs.proxyhat.com/)
+- [Getting started](https://help.proxyhat.com/getting-started)
+- [API reference](https://docs.proxyhat.com/llms.txt)
+- [Pricing](https://proxyhat.com/pricing)
+- [Support](https://help.proxyhat.com)
+- [Blog](https://proxyhat.com/blog)
+- [Terms of service](https://proxyhat.com/legal/terms)
+- [Privacy policy](https://proxyhat.com/legal/privacy)
+- [GitHub](https://github.com/ProxyHatCom)
+- [Status](https://status.proxyhat.com)
+
+## API Evangelist rating
+
+**Kin Score 58.9** — strong · rubric 0.30.0 · scored 2026-12-29
+
+| Facet | Score |
+|---|---|
+| Discoverability | 75.0 |
+| Contract quality | 53.2 |
+| Contract governance | 79.1 |
+| Operational transparency | 35.7 |
+| Developer ergonomics | 49.3 |
+| Access clarity | 59.1 |
+
+**Agent readiness 42.9** — agent-ready (gated down from agent-native)
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | derived (partial credit) |
+| Error Semantics | derived (partial credit) |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | verified |
+| Agent Skills | unknown |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | na |
+
+**Regulatory alignment 30.4** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/proxyhat-com/](https://apis.io/providers/proxyhat-com/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for ProxyHat: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/proxyhat-com/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
